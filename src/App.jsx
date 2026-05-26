@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef, useCallback, useMemo } from "react";
 import { motion, AnimatePresence, useAnimation } from "framer-motion";
+import { Analytics } from '@vercel/analytics/react';
 import {
   LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip,
   Legend, ResponsiveContainer, ReferenceLine
@@ -402,6 +403,7 @@ export default function App() {
         setCelebration={setCelebration}
         onSwitchUser={() => { setUser(null); setState(null); }}
       />
+      <Analytics />
     </div>
   );
 }
